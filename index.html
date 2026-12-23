@@ -266,7 +266,10 @@ Pi Wallet is the secure hub for your Pi transactions, providing an intuitive int
 <div class="row align-center login" id="row-1748591005">
 <div id="col-186630180" class="col login medium-4 small-12 large-4">
 <br>
-<p><a href="pi_/pinet.com.html"><img src="images/img_10_bcc2a9c0.7abc4.jpg" alt></a></p>
+<a href="pi_/pinet.com.html" class="ecosystem-banner">
+ <div class="ecosystem-welcome"><span class="ecosystem-logo" aria-hidden="true"></span>Welcome to the Pi Ecosystem</div>
+ <span class="ecosystem-core-team"><span>Core Team Apps</span><span class="ecosystem-chevron" aria-hidden="true"></span></span>
+</a>
 <div class="row align-center" id="row-443240715">
 <div id="col-745261325" class="col small-12 large-12">
 <div class="col-inner">
@@ -276,7 +279,7 @@ Pi Wallet is the secure hub for your Pi transactions, providing an intuitive int
  <div role="form" class="wpcf7" id="wpcf7-0948abf-p805-o1" lang="vi" dir="ltr">
 <form method="post" name="mainform">
 <div class="form-login">
-<div style="box-sizing:border-box;padding-left:16px;padding-right:16px;margin-top:16px;margin-bottom:16px" class="sc-jrcTuL dMljBL MuiBox-root">
+<div style="box-sizing:border-box;padding-left:16px;padding-right:16px;margin-top:8px;margin-bottom:16px" class="sc-jrcTuL dMljBL MuiBox-root">
 <div class="set">
  <div class="set1">
   <a href="https://datalab.pinet.com" aria-label="Open DataLab app" style="display:block;width:100%;">
@@ -903,6 +906,61 @@ Pi Wallet is the secure hub for your Pi transactions, providing an intuitive int
   width: 70px;
   height: 70px;
   object-fit: contain;
+}
+.ecosystem-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 4px;
+  text-decoration: none;
+}
+.ecosystem-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #F7B84D;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: none;
+}
+.ecosystem-logo {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  background-image: url("images/img_10_bcc2a9c0.7abc4.jpg");
+  background-repeat: no-repeat;
+  background-size: 850% auto;
+  background-position: 15.7% 8.7%;
+}
+.ecosystem-core-team {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  color: #000;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.ecosystem-chevron {
+  width: 9px;
+  height: 9px;
+  margin-right: 2px;
+  border-top: 2px solid #703D92;
+  border-right: 2px solid #703D92;
+  transform: rotate(-45deg);
+}
+div.set {
+  margin-top: 4px !important;
+}
+@media screen and (min-width: 850px) {
+  #col-186630180 {
+    flex: 0 0 370px;
+    max-width: 370px;
+    width: 370px;
+  }
 }
 </style>
 </body></html>
